@@ -1,4 +1,6 @@
 <?php
+include("about_me.php");
+echo "EX04<br/>";
 session_start();  // 啟用交談期
 $username = "";
 $password = "";
